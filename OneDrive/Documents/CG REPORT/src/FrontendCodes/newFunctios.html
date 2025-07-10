@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>the new script</title>
+        <script>
+          function add(... args)
+           {
+            let sum = typeof(args[0]) === 'string' ? '' : 0 ;
+            for(let i=0; i<=args.length-1; i++) 
+            {
+                sum += args[i];
+            }
+            console.log(sum);
+          }
+          add(); //0
+          add(1,2); //3
+          add(1,2,3,4); //10
+          add("Java","SQL"); //0JavaSQL
+
+                
+          let sqr = () => {
+            let a = 2;
+            let result = a * a;
+            return(result);
+          }
+        console.log(sqr());
+
+
+        </script>
+    </head>
+</html>
